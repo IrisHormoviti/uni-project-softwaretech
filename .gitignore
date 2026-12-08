@@ -32,6 +32,10 @@ buildNumber.properties
 # Spring Boot
 spring-boot-starter-parent/
 
+# SonarCloud / SonarScanner
+.scannerwork/
+.sonar/
+
 # Uploads
 uploads/*
 !uploads/.gitkeep
